@@ -1,24 +1,28 @@
 {
   "name": "geo-boundaries-world-110m",
-  "title": "Country Polygons as GeoJSON at 1:110m",
+  "title": "World Country Outlines, Low Detail (Deprecated)",
   "version": "0.1.0",
-  "description": "geodata data package providing geojson polygons for all the world's countries",
+  "description": "A simple world map of 177 countries and territories at Natural Earth's coarsest scale, 1:110 million, with each outline carrying its name, ISO codes, continent and old population and GDP estimates. This package is no longer maintained: use geo-countries for current boundaries.",
   "repository": {
     "type": "git",
     "url": "git://github.com/datasets/geo-boundaries-world-110m.git"
   },
-  "sources": [{
-    "name": "Natural Earth",
-    "web": "http://www.naturalearthdata.com/downloads/10m-cultural-vectors/"
-  }],
+  "sources": [
+    {
+      "name": "Natural Earth",
+      "web": "http://www.naturalearthdata.com/downloads/10m-cultural-vectors/"
+    }
+  ],
   "keywords": [
     "geodata",
     "vector"
   ],
-  "licenses": [{
-    "type": "ODC-PDDL",
-    "url": "http://opendatacommons.org/licenses/pddl/1.0/"
-   }],
+  "licenses": [
+    {
+      "type": "ODC-PDDL",
+      "url": "http://opendatacommons.org/licenses/pddl/1.0/"
+    }
+  ],
   "resources": [
     {
       "name": "countries",
