@@ -10,7 +10,8 @@
   "sources": [
     {
       "name": "Natural Earth",
-      "web": "http://www.naturalearthdata.com/downloads/10m-cultural-vectors/"
+      "title": "Natural Earth, 1:110m Admin-0 Countries",
+      "path": "https://www.naturalearthdata.com/downloads/110m-cultural-vectors/110m-admin-0-countries/"
     }
   ],
   "keywords": [
@@ -38,5 +39,54 @@
   "homepage": "https://github.com/datasets/geo-boundaries-world-110m",
   "has_solutions": [
     "global-country-region-reference-data"
+  ],
+  "views": [
+    {
+      "name": "map",
+      "title": "A rough world map of 177 countries and territories, no longer maintained",
+      "description": "1:110 million outlines from an old Natural Earth release. For new work use geo-countries.",
+      "resources": [
+        "countries"
+      ],
+      "specType": "vega-lite",
+      "spec": {
+        "width": "container",
+        "height": 460,
+        "projection": {
+          "type": "naturalEarth1"
+        },
+        "layer": [
+          {
+            "data": {
+              "url": "https://raw.githubusercontent.com/datasets/geo-boundaries-world-110m/main/countries.geojson",
+              "format": {
+                "type": "json",
+                "property": "features"
+              }
+            },
+            "mark": {
+              "type": "geoshape",
+              "fill": "#c9ced6",
+              "stroke": "#111827",
+              "strokeWidth": 0.5
+            },
+            "encoding": {
+              "tooltip": [
+                {
+                  "field": "properties.name",
+                  "type": "nominal",
+                  "title": "Country or area"
+                },
+                {
+                  "field": "properties.iso_a3",
+                  "type": "nominal",
+                  "title": "ISO code"
+                }
+              ]
+            }
+          }
+        ]
+      }
+    }
   ]
 }
