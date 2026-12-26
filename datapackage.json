@@ -20,8 +20,9 @@
   ],
   "licenses": [
     {
-      "type": "ODC-PDDL",
-      "url": "http://opendatacommons.org/licenses/pddl/1.0/"
+      "name": "ODC-PDDL-1.0",
+      "path": "https://opendatacommons.org/licenses/pddl/1-0/",
+      "title": "Open Data Commons Public Domain Dedication and License v1.0"
     }
   ],
   "resources": [
