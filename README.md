@@ -4,5 +4,5 @@
 Please use the newer and better maintained datapackage https://github.com/datasets/geo-countries
 
 ## Data
-GeoJSON outlines of 177 countries and territories at Natural Earth's coarsest scale, 1:110 million. It is not every country: small ones such as Singapore, Malta, Bahrain and the Maldives are missing.
+A light world map: GeoJSON outlines of 177 countries and territories from Natural Earth. Singapore, Malta, Bahrain and the Maldives are too small to appear at this scale (1:110 million).
 
